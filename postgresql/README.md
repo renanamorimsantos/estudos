@@ -1,4 +1,4 @@
-\# Banco de Dados (PostgreSQL)
+# Banco de Dados (PostgreSQL)
 
 
 
