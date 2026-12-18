@@ -10,3 +10,4 @@ Exercícios práticos de SQL e modelagem de dados, feitos durante os cursos da A
 |[04](aulas_postgresql_02.sql)|Criação de transações, com ROLLBACK e COMMIT, e criação de SEQUENCE e TYPE|
 |[05](aulas_postgresql_03.sql)|Uso de FUNCTIONs|
 |[06](aulas_postgresql_04.sql)|Início de estudo de plpgsql, uso de IF...ELSE, ELSEIF e CASE...WHEN|
+|[07](aulas_postgresql_05.sql)|Estudo de LOOPs, com WHILE e FOR|
